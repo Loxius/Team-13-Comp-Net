@@ -1,0 +1,8 @@
+1796421571.76,subscribed,subA,,temperature
+1796421580.396,subscribed,subB,,humidity
+1796421586.525,delivered,temp1,1,ok
+1796421592.157,delivered,hum1,1,ok
+1796421597.036,delivered,temp1,2,ok
+1796421603.014,delivered,hum1,2,ok
+1796421608.164,rejected,,,label not allowed for this sensor
+1796421614.023,delivered,temp1,3,ok
